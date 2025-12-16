@@ -111,6 +111,14 @@ matches:
     replace: "#MT4 "
   - triggers: [";!", ";！"]
     replace: "![[^^"
+  - triggers: [";kmss", "；kmss"]
+    replace: "https://airtable.com/appdNOQQDlajOo9po/tblryWdSyJvmJlnka/viw2cmqlrc9JbJmUw?blocks=hide"
+  - triggers: [";dmss", "；dmss"]
+    replace: "https://airtable.com/appdNOQQDlajOo9po/tblryWdSyJvmJlnka/viwdgwc3A5P4aNElr?blocks=hide"
+  - triggers: [";srss", "；srss"]
+    replace: "https://airtable.com/appdNOQQDlajOo9po/tblryWdSyJvmJlnka/viwl8xn2XKbHpEgeu?blocks=hide"
+  - triggers: [";iotoss", "；iotoss"]
+    replace: "https://airtable.com/appdNOQQDlajOo9po/tblryWdSyJvmJlnka/viw9SJ9Na0ir0wKOX?blocks=hide"
   - triggers: [";d", "；d"]
     replace: "{{today}}"
     vars:
